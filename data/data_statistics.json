@@ -1,0 +1,56 @@
+{
+  "source_url": "https://raw.githubusercontent.com/mhjabreel/CharCnn_Keras/master/data/ag_news_csv/train.csv",
+  "source_md5": "b1a00f826fdfbd249f79597b59e1dc12",
+  "source_sha256": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+  "seed": 42,
+  "validation_fraction": 0.1,
+  "original_train_rows": 120000,
+  "empty_rows_removed": 0,
+  "conflicting_text_groups_removed": 22,
+  "conflicting_rows_removed": 44,
+  "same_label_duplicate_rows_removed": 129,
+  "cleaned_rows": 119827,
+  "training_rows": 107844,
+  "validation_rows": 11983,
+  "exact_normalized_overlap_between_splits": 0,
+  "official_test_rows_documented": 7600,
+  "official_test_downloaded": false,
+  "official_test_evaluated": false,
+  "input": "title + single space + description (not full article body)",
+  "normalization": "lowercase and collapse whitespace; regex tokens of >= 2 word characters",
+  "deduplication_key": "lowercased, whitespace-normalized title + description",
+  "per_class": {
+    "World": {
+      "original_train": 30000,
+      "training": 26982,
+      "validation": 2998
+    },
+    "Sports": {
+      "original_train": 30000,
+      "training": 26979,
+      "validation": 2998
+    },
+    "Business": {
+      "original_train": 30000,
+      "training": 26954,
+      "validation": 2995
+    },
+    "Sci/Tech": {
+      "original_train": 30000,
+      "training": 26929,
+      "validation": 2992
+    }
+  },
+  "training_token_length": {
+    "mean": 37.541402396053556,
+    "median": 37.0,
+    "min": 12,
+    "max": 173
+  },
+  "validation_token_length": {
+    "mean": 37.38312609530168,
+    "median": 37.0,
+    "min": 12,
+    "max": 148
+  }
+}

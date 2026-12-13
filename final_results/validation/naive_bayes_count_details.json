@@ -1,0 +1,55 @@
+{
+  "report": {
+    "World": {
+      "precision": 0.9210706932052162,
+      "recall": 0.895263509006004,
+      "f1-score": 0.9079837618403248,
+      "support": 2998.0
+    },
+    "Sports": {
+      "precision": 0.95027445915402,
+      "recall": 0.9816544362908606,
+      "f1-score": 0.9657095980311731,
+      "support": 2998.0
+    },
+    "Business": {
+      "precision": 0.8834355828220859,
+      "recall": 0.8654424040066778,
+      "f1-score": 0.8743464327879912,
+      "support": 2995.0
+    },
+    "Sci/Tech": {
+      "precision": 0.8772218564845293,
+      "recall": 0.8907085561497327,
+      "f1-score": 0.8839137645107794,
+      "support": 2992.0
+    },
+    "accuracy": 0.9082867395476926,
+    "macro avg": {
+      "precision": 0.9080006479164628,
+      "recall": 0.9082672263633187,
+      "f1-score": 0.9079883892925671,
+      "support": 11983.0
+    },
+    "weighted avg": {
+      "precision": 0.9080222091234956,
+      "recall": 0.9082867395476926,
+      "f1-score": 0.9080088661028988,
+      "support": 11983.0
+    }
+  },
+  "prediction_seconds": [
+    0.46301775000756606,
+    0.41247333300998434,
+    0.42621520900866017,
+    0.4535005840007216,
+    0.5133076249912847
+  ],
+  "iterations": null,
+  "classifier": {
+    "alpha": 1.0,
+    "class_prior": null,
+    "fit_prior": true,
+    "force_alpha": true
+  }
+}

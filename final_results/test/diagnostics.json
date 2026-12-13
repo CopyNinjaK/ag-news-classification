@@ -1,0 +1,7 @@
+{
+  "lr_errors": 597,
+  "lr_business_tech_swaps": 249,
+  "rule_no_hit_rows": 2175,
+  "rule_no_hit_accuracy": 0.2432183908045977,
+  "rule_hit_accuracy": 0.8197235023041475
+}

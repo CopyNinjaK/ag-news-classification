@@ -1,0 +1,30 @@
+{
+  "selected": {
+    "rule_based": "keywords",
+    "naive_bayes": "count",
+    "logistic_regression": "count"
+  },
+  "selection": "Within family: highest validation macro-F1, then accuracy, then count",
+  "vocabulary_sha256": "fa5b4a187e77e7f04334182c4be149122a1d5cfd1d413805b146f95731a95ff0",
+  "metrics_sha256": "ac82ed3a4ea3f5f527a2a3ff8c590472dcbf7dfe321afecfcadf7eeac0b3c86a",
+  "seed": 42,
+  "train_rows": 107844,
+  "validation_rows": 11983,
+  "refit": "all cleaned development rows, ordered by source row",
+  "train_sha256": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+  "keywords_sha256": "76e4c44865931d8023633de9c0beba5527e351405b4a5ec9074b43bb827b8b6e",
+  "code_sha256": {
+    "news_models.py": "7daed6851fa97fca77e8bd2f9f96a8296dc3b540cfc67272277a460e59763cb4",
+    "run_experiments.py": "57b6d04723f48b8462f581a1433d11f5686cade848d3731add0405ff5ef29e16",
+    "run_final.py": "7af55953f72245f170a0802179f0883c0bd65fe3600a8ba9efc402dfb8c2600c"
+  },
+  "source_revision": {
+    "original_run_experiments_sha256": "c756b535acc59ad9a2a58247a9e5a1e6fdf0e609e2a40d5d9d562469061fd4ee",
+    "change": "Only CPU description and library path logging changed after evaluation."
+  },
+  "sklearn": "1.9.1",
+  "platform": "macOS-15.0-arm64-arm-64bit",
+  "python": "3.12.14",
+  "threads": 1,
+  "timing": "one fit incl. vectorization, one warm-up then median of five batch predictions"
+}

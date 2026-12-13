@@ -1,0 +1,38 @@
+{
+  "test_url": "https://raw.githubusercontent.com/mhjabreel/CharCnn_Keras/master/data/ag_news_csv/test.csv",
+  "test_sha256": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699",
+  "test_md5": "d52ea96a97a2d943681189a97654912d",
+  "selection_sha256": "bf5b99573feb0ce3785824720808cb4f3643bb776a6b0b786945d273e1351cc3",
+  "original_selection_sha256": "87fae6a84c72c0142854e32443762e4c95bce186ff386c938636a580caa461ec",
+  "evaluation_sha256": "3da26ce3c629be0bc0900e93b96914de8198d112507a219414570c2ee28b5bc7",
+  "train_rows": 119827,
+  "test_rows": 7600,
+  "class_counts": [
+    1900,
+    1900,
+    1900,
+    1900
+  ],
+  "test_rows_seen_in_training": 10,
+  "duplicate_test_rows_after_first": 0,
+  "test_rows_excluded": 0,
+  "labels": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+  ],
+  "model_sha256": {
+    "rule_based": "b0d7614704ebe34c66610cabbf90d74d2410f1451cb73dce6f1d1fd2670a67f2",
+    "naive_bayes": "a15b6ba553ead7fb9b48e04b8a500f2e753025e5d2516737656e9c1a8c23406e",
+    "logistic_regression": "a67ae06d1f03119709b99943e8aecfc119ac7635e5e65d63425c9e187e46fa67"
+  },
+  "no_match_rows": 2175,
+  "fallback_order": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+  ],
+  "rule_fit_note": "Class counts only. No comparable manual authoring time."
+}

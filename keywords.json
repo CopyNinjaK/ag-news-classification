@@ -1,0 +1,6 @@
+{
+  "World": ["war", "military", "troops", "soldiers", "army", "rebels", "insurgents", "bomb", "bombs", "bombing", "attack", "attacks", "police", "election", "elections", "president", "government", "minister", "parliament", "political", "opposition", "voters", "vote", "iraq", "iraqi", "israel", "palestinian", "iran", "afghanistan", "ceasefire"],
+  "Sports": ["sports", "sport", "team", "teams", "game", "games", "match", "league", "season", "coach", "player", "players", "champion", "championship", "tournament", "football", "soccer", "baseball", "basketball", "tennis", "golf", "olympics", "olympic", "pitcher", "touchdown", "touchdowns", "striker", "nfl", "nba", "stadium"],
+  "Business": ["business", "market", "markets", "stock", "stocks", "shares", "earnings", "profit", "profits", "revenue", "investors", "investment", "bank", "banks", "banking", "economy", "economic", "financial", "finance", "dollar", "dollars", "oil", "crude", "inflation", "treasury", "ipo", "merger", "acquisition", "quarter", "sales"],
+  "Sci/Tech": ["technology", "software", "computer", "computers", "internet", "web", "online", "digital", "wireless", "broadband", "voip", "chip", "chips", "processor", "server", "servers", "windows", "linux", "microsoft", "intel", "ibm", "virus", "worms", "scientists", "researchers", "science", "space", "nasa", "satellite", "genome"]
+}

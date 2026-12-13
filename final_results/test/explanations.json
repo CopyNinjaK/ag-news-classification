@@ -1,0 +1,1150 @@
+[
+  {
+    "model": "rule_based",
+    "source_row": 32,
+    "text": "Sister of man who died in Vancouver police custody slams chief (Canadian Press) Canadian Press - VANCOUVER (CP) - The sister of a man who died after a violent confrontation with police has demanded the city's chief constable resign for defending the officer involved.",
+    "truth": "World",
+    "prediction": "World",
+    "evidence": {
+      "matches": {
+        "World": {
+          "police": 2
+        },
+        "Sports": {},
+        "Business": {},
+        "Sci/Tech": {}
+      },
+      "scores": {
+        "World": 2,
+        "Sports": 0,
+        "Business": 0,
+        "Sci/Tech": 0
+      },
+      "no_match": false,
+      "tie_at_maximum": false,
+      "tie_priority": [
+        "World",
+        "Sports",
+        "Business",
+        "Sci/Tech"
+      ]
+    }
+  },
+  {
+    "model": "rule_based",
+    "source_row": 26,
+    "text": "Giddy Phelps Touches Gold for First Time Michael Phelps won the gold medal in the 400 individual medley and set a world record in a time of 4 minutes 8.26 seconds.",
+    "truth": "Sports",
+    "prediction": "World",
+    "evidence": {
+      "matches": {
+        "World": {},
+        "Sports": {},
+        "Business": {},
+        "Sci/Tech": {}
+      },
+      "scores": {
+        "World": 0,
+        "Sports": 0,
+        "Business": 0,
+        "Sci/Tech": 0
+      },
+      "no_match": true,
+      "tie_at_maximum": true,
+      "tie_priority": [
+        "World",
+        "Sports",
+        "Business",
+        "Sci/Tech"
+      ]
+    }
+  },
+  {
+    "model": "rule_based",
+    "source_row": 0,
+    "text": "Fears for T N pension after talks Unions representing workers at Turner   Newall say they are 'disappointed' after talks with stricken parent firm Federal Mogul.",
+    "truth": "Business",
+    "prediction": "World",
+    "evidence": {
+      "matches": {
+        "World": {},
+        "Sports": {},
+        "Business": {},
+        "Sci/Tech": {}
+      },
+      "scores": {
+        "World": 0,
+        "Sports": 0,
+        "Business": 0,
+        "Sci/Tech": 0
+      },
+      "no_match": true,
+      "tie_at_maximum": true,
+      "tie_priority": [
+        "World",
+        "Sports",
+        "Business",
+        "Sci/Tech"
+      ]
+    }
+  },
+  {
+    "model": "rule_based",
+    "source_row": 1,
+    "text": "The Race is On: Second Private Team Sets Launch Date for Human Spaceflight (SPACE.com) SPACE.com - TORONTO, Canada -- A second\\team of rocketeers competing for the  #36;10 million Ansari X Prize, a contest for\\privately funded suborbital space flight, has officially announced the first\\launch date for its manned rocket.",
+    "truth": "Sci/Tech",
+    "prediction": "Sci/Tech",
+    "evidence": {
+      "matches": {
+        "World": {},
+        "Sports": {
+          "team": 2
+        },
+        "Business": {},
+        "Sci/Tech": {
+          "space": 3
+        }
+      },
+      "scores": {
+        "World": 0,
+        "Sports": 2,
+        "Business": 0,
+        "Sci/Tech": 3
+      },
+      "no_match": false,
+      "tie_at_maximum": false,
+      "tie_priority": [
+        "World",
+        "Sports",
+        "Business",
+        "Sci/Tech"
+      ]
+    }
+  },
+  {
+    "model": "rule_based",
+    "source_row": 83,
+    "text": "Intel to delay product aimed for high-definition TVs SAN FRANCISCO -- In the latest of a series of product delays, Intel Corp. has postponed the launch of a video display chip it had previously planned to introduce by year end, putting off a showdown with Texas Instruments Inc. in the fast-growing market for high-definition television displays.",
+    "truth": "Business",
+    "prediction": "Sci/Tech",
+    "evidence": {
+      "matches": {
+        "World": {},
+        "Sports": {},
+        "Business": {
+          "market": 1
+        },
+        "Sci/Tech": {
+          "chip": 1,
+          "intel": 2
+        }
+      },
+      "scores": {
+        "World": 0,
+        "Sports": 0,
+        "Business": 1,
+        "Sci/Tech": 3
+      },
+      "no_match": false,
+      "tie_at_maximum": false,
+      "tie_priority": [
+        "World",
+        "Sports",
+        "Business",
+        "Sci/Tech"
+      ]
+    }
+  },
+  {
+    "model": "rule_based",
+    "source_row": 110,
+    "text": "Yahoo! Ups Ante for Small Businesses Web giant Yahoo! is gambling that price cuts on its domain name registration and Web hosting products will make it more competitive with discounters in the space -- which means that small businesses looking to move online get a sweeter deal through ...",
+    "truth": "Business",
+    "prediction": "Sci/Tech",
+    "evidence": {
+      "matches": {
+        "World": {},
+        "Sports": {},
+        "Business": {},
+        "Sci/Tech": {
+          "online": 1,
+          "space": 1,
+          "web": 2
+        }
+      },
+      "scores": {
+        "World": 0,
+        "Sports": 0,
+        "Business": 0,
+        "Sci/Tech": 4
+      },
+      "no_match": false,
+      "tie_at_maximum": false,
+      "tie_priority": [
+        "World",
+        "Sports",
+        "Business",
+        "Sci/Tech"
+      ]
+    }
+  },
+  {
+    "model": "rule_based",
+    "source_row": 20,
+    "text": "IBM to hire even more new workers By the end of the year, the computing giant plans to have its biggest headcount since 1991.",
+    "truth": "Sci/Tech",
+    "prediction": "Sci/Tech",
+    "evidence": {
+      "matches": {
+        "World": {},
+        "Sports": {},
+        "Business": {},
+        "Sci/Tech": {
+          "ibm": 1
+        }
+      },
+      "scores": {
+        "World": 0,
+        "Sports": 0,
+        "Business": 0,
+        "Sci/Tech": 1
+      },
+      "no_match": false,
+      "tie_at_maximum": false,
+      "tie_priority": [
+        "World",
+        "Sports",
+        "Business",
+        "Sci/Tech"
+      ]
+    }
+  },
+  {
+    "model": "rule_based",
+    "source_row": 23,
+    "text": "Some People Not Eligible to Get in on Google IPO Google has billed its IPO as a way for everyday people to get in on the process, denying Wall Street the usual stranglehold it's had on IPOs. Public bidding, a minimum of just five shares, an open process with 28 underwriters - all this pointed to a new level of public participation. But this isn't the case.",
+    "truth": "Sci/Tech",
+    "prediction": "Business",
+    "evidence": {
+      "matches": {
+        "World": {},
+        "Sports": {},
+        "Business": {
+          "ipo": 2,
+          "shares": 1
+        },
+        "Sci/Tech": {}
+      },
+      "scores": {
+        "World": 0,
+        "Sports": 0,
+        "Business": 3,
+        "Sci/Tech": 0
+      },
+      "no_match": false,
+      "tie_at_maximum": false,
+      "tie_priority": [
+        "World",
+        "Sports",
+        "Business",
+        "Sci/Tech"
+      ]
+    }
+  },
+  {
+    "model": "naive_bayes",
+    "source_row": 32,
+    "text": "Sister of man who died in Vancouver police custody slams chief (Canadian Press) Canadian Press - VANCOUVER (CP) - The sister of a man who died after a violent confrontation with police has demanded the city's chief constable resign for defending the officer involved.",
+    "truth": "World",
+    "prediction": "World",
+    "evidence": {
+      "predicted_class": "World",
+      "runner_up": "Sports",
+      "score_margin": 66.41453609896882,
+      "intercept_or_prior_margin": 0.00010007171814763183,
+      "top_word_contributions_to_margin": [
+        {
+          "term": "canadian press",
+          "contribution": 11.341506353429104
+        },
+        {
+          "term": "press canadian",
+          "contribution": 6.074008339171913
+        },
+        {
+          "term": "custody",
+          "contribution": 4.623765253451747
+        },
+        {
+          "term": "police",
+          "contribution": 4.3817416410887216
+        },
+        {
+          "term": "canadian",
+          "contribution": 4.107122046303708
+        },
+        {
+          "term": "chief",
+          "contribution": 3.2107288068379987
+        },
+        {
+          "term": "press",
+          "contribution": 3.1395281435475653
+        },
+        {
+          "term": "press vancouver",
+          "contribution": 3.0513686126979973
+        },
+        {
+          "term": "defending",
+          "contribution": -2.324867190942495
+        },
+        {
+          "term": "died",
+          "contribution": 2.292244685793161
+        }
+      ],
+      "note": "Positive contributions favor the prediction over the runner-up; top 10 only."
+    }
+  },
+  {
+    "model": "naive_bayes",
+    "source_row": 26,
+    "text": "Giddy Phelps Touches Gold for First Time Michael Phelps won the gold medal in the 400 individual medley and set a world record in a time of 4 minutes 8.26 seconds.",
+    "truth": "Sports",
+    "prediction": "Sports",
+    "evidence": {
+      "predicted_class": "Sports",
+      "runner_up": "World",
+      "score_margin": 56.319026920434794,
+      "intercept_or_prior_margin": -0.00010007171814763183,
+      "top_word_contributions_to_margin": [
+        {
+          "term": "gold",
+          "contribution": 4.484350950194765
+        },
+        {
+          "term": "medal in",
+          "contribution": 3.0137446174331295
+        },
+        {
+          "term": "phelps",
+          "contribution": 2.851936403560419
+        },
+        {
+          "term": "gold medal",
+          "contribution": 2.7978738254480007
+        },
+        {
+          "term": "medal",
+          "contribution": 2.6810326672638576
+        },
+        {
+          "term": "the gold",
+          "contribution": 2.320597436873184
+        },
+        {
+          "term": "seconds",
+          "contribution": 2.2204235807930335
+        },
+        {
+          "term": "gold for",
+          "contribution": 2.208727541029841
+        },
+        {
+          "term": "time",
+          "contribution": 2.1706520693930944
+        },
+        {
+          "term": "giddy",
+          "contribution": 2.054576861202584
+        }
+      ],
+      "note": "Positive contributions favor the prediction over the runner-up; top 10 only."
+    }
+  },
+  {
+    "model": "naive_bayes",
+    "source_row": 0,
+    "text": "Fears for T N pension after talks Unions representing workers at Turner   Newall say they are 'disappointed' after talks with stricken parent firm Federal Mogul.",
+    "truth": "Business",
+    "prediction": "Business",
+    "evidence": {
+      "predicted_class": "Business",
+      "runner_up": "World",
+      "score_margin": 17.28239882480466,
+      "intercept_or_prior_margin": -0.001034557652054957,
+      "top_word_contributions_to_margin": [
+        {
+          "term": "mogul",
+          "contribution": 3.4906031177856267
+        },
+        {
+          "term": "pension",
+          "contribution": 3.1141255465507136
+        },
+        {
+          "term": "parent",
+          "contribution": 2.7256762548315496
+        },
+        {
+          "term": "talks",
+          "contribution": -2.13308155519565
+        },
+        {
+          "term": "for pension",
+          "contribution": 2.073537097998983
+        },
+        {
+          "term": "unions representing",
+          "contribution": 1.9400057053744604
+        },
+        {
+          "term": "firm",
+          "contribution": 1.8714129139088485
+        },
+        {
+          "term": "parent firm",
+          "contribution": 1.7858550255472014
+        },
+        {
+          "term": "workers at",
+          "contribution": 1.73321129206178
+        },
+        {
+          "term": "stricken",
+          "contribution": -1.6153423561149527
+        }
+      ],
+      "note": "Positive contributions favor the prediction over the runner-up; top 10 only."
+    }
+  },
+  {
+    "model": "naive_bayes",
+    "source_row": 1,
+    "text": "The Race is On: Second Private Team Sets Launch Date for Human Spaceflight (SPACE.com) SPACE.com - TORONTO, Canada -- A second\\team of rocketeers competing for the  #36;10 million Ansari X Prize, a contest for\\privately funded suborbital space flight, has officially announced the first\\launch date for its manned rocket.",
+    "truth": "Sci/Tech",
+    "prediction": "Sci/Tech",
+    "evidence": {
+      "predicted_class": "Sci/Tech",
+      "runner_up": "World",
+      "score_margin": 105.96808593666412,
+      "intercept_or_prior_margin": -0.001969917666800214,
+      "top_word_contributions_to_margin": [
+        {
+          "term": "space com",
+          "contribution": 11.447102487873696
+        },
+        {
+          "term": "space",
+          "contribution": 10.391564105738109
+        },
+        {
+          "term": "launch date",
+          "contribution": 6.235000421579517
+        },
+        {
+          "term": "com",
+          "contribution": 5.900482402188565
+        },
+        {
+          "term": "com space",
+          "contribution": 5.037093051527698
+        },
+        {
+          "term": "million ansari",
+          "contribution": 3.7153372115453784
+        },
+        {
+          "term": "space flight",
+          "contribution": 3.4921936602311696
+        },
+        {
+          "term": "launch",
+          "contribution": 3.43155284221001
+        },
+        {
+          "term": "ansari prize",
+          "contribution": 3.176340710812692
+        },
+        {
+          "term": "manned",
+          "contribution": 3.1706100361037084
+        }
+      ],
+      "note": "Positive contributions favor the prediction over the runner-up; top 10 only."
+    }
+  },
+  {
+    "model": "naive_bayes",
+    "source_row": 83,
+    "text": "Intel to delay product aimed for high-definition TVs SAN FRANCISCO -- In the latest of a series of product delays, Intel Corp. has postponed the launch of a video display chip it had previously planned to introduce by year end, putting off a showdown with Texas Instruments Inc. in the fast-growing market for high-definition television displays.",
+    "truth": "Business",
+    "prediction": "Sci/Tech",
+    "evidence": {
+      "predicted_class": "Sci/Tech",
+      "runner_up": "Business",
+      "score_margin": 72.87599496004827,
+      "intercept_or_prior_margin": -0.0009353600147452568,
+      "top_word_contributions_to_margin": [
+        {
+          "term": "high definition",
+          "contribution": 5.107272990142338
+        },
+        {
+          "term": "definition",
+          "contribution": 4.503131370334579
+        },
+        {
+          "term": "intel",
+          "contribution": 2.816193604034371
+        },
+        {
+          "term": "definition television",
+          "contribution": 2.597311558573832
+        },
+        {
+          "term": "product",
+          "contribution": 2.4411732969401854
+        },
+        {
+          "term": "the launch",
+          "contribution": 2.30509433095666
+        },
+        {
+          "term": "definition tvs",
+          "contribution": 2.2295867784485157
+        },
+        {
+          "term": "launch of",
+          "contribution": 2.174604644031163
+        },
+        {
+          "term": "display",
+          "contribution": 2.007400623090632
+        },
+        {
+          "term": "video",
+          "contribution": 1.9889963135305848
+        }
+      ],
+      "note": "Positive contributions favor the prediction over the runner-up; top 10 only."
+    }
+  },
+  {
+    "model": "naive_bayes",
+    "source_row": 110,
+    "text": "Yahoo! Ups Ante for Small Businesses Web giant Yahoo! is gambling that price cuts on its domain name registration and Web hosting products will make it more competitive with discounters in the space -- which means that small businesses looking to move online get a sweeter deal through ...",
+    "truth": "Business",
+    "prediction": "Sci/Tech",
+    "evidence": {
+      "predicted_class": "Sci/Tech",
+      "runner_up": "Business",
+      "score_margin": 51.55592162021321,
+      "intercept_or_prior_margin": -0.0009353600147452568,
+      "top_word_contributions_to_margin": [
+        {
+          "term": "yahoo",
+          "contribution": 4.617028074076371
+        },
+        {
+          "term": "web",
+          "contribution": 4.527849832058811
+        },
+        {
+          "term": "the space",
+          "contribution": 3.970702514857816
+        },
+        {
+          "term": "space",
+          "contribution": 3.481593603240559
+        },
+        {
+          "term": "yahoo is",
+          "contribution": 3.028094474666286
+        },
+        {
+          "term": "domain",
+          "contribution": 2.9306391385155734
+        },
+        {
+          "term": "domain name",
+          "contribution": 2.7732022250374957
+        },
+        {
+          "term": "and web",
+          "contribution": 2.717939546362448
+        },
+        {
+          "term": "hosting",
+          "contribution": 2.597311558573832
+        },
+        {
+          "term": "means that",
+          "contribution": 2.5580908454205513
+        }
+      ],
+      "note": "Positive contributions favor the prediction over the runner-up; top 10 only."
+    }
+  },
+  {
+    "model": "naive_bayes",
+    "source_row": 20,
+    "text": "IBM to hire even more new workers By the end of the year, the computing giant plans to have its biggest headcount since 1991.",
+    "truth": "Sci/Tech",
+    "prediction": "Business",
+    "evidence": {
+      "predicted_class": "Business",
+      "runner_up": "Sci/Tech",
+      "score_margin": 1.494638097400923,
+      "intercept_or_prior_margin": 0.0009353600147452568,
+      "top_word_contributions_to_margin": [
+        {
+          "term": "computing",
+          "contribution": -2.288427278471449
+        },
+        {
+          "term": "new workers",
+          "contribution": 2.1648623762239243
+        },
+        {
+          "term": "workers",
+          "contribution": 1.5268559543427784
+        },
+        {
+          "term": "computing giant",
+          "contribution": -1.4186565622321865
+        },
+        {
+          "term": "the computing",
+          "contribution": -1.3673632678446364
+        },
+        {
+          "term": "ibm",
+          "contribution": -1.364019112077326
+        },
+        {
+          "term": "biggest",
+          "contribution": 1.3381252293097567
+        },
+        {
+          "term": "its biggest",
+          "contribution": 1.2798241878538725
+        },
+        {
+          "term": "ibm to",
+          "contribution": -1.1822677841679567
+        },
+        {
+          "term": "workers by",
+          "contribution": 1.1462927952293498
+        }
+      ],
+      "note": "Positive contributions favor the prediction over the runner-up; top 10 only."
+    }
+  },
+  {
+    "model": "naive_bayes",
+    "source_row": 23,
+    "text": "Some People Not Eligible to Get in on Google IPO Google has billed its IPO as a way for everyday people to get in on the process, denying Wall Street the usual stranglehold it's had on IPOs. Public bidding, a minimum of just five shares, an open process with 28 underwriters - all this pointed to a new level of public participation. But this isn't the case.",
+    "truth": "Sci/Tech",
+    "prediction": "Sci/Tech",
+    "evidence": {
+      "predicted_class": "Sci/Tech",
+      "runner_up": "Business",
+      "score_margin": 18.149905423903874,
+      "intercept_or_prior_margin": -0.0009353600147452568,
+      "top_word_contributions_to_margin": [
+        {
+          "term": "an open",
+          "contribution": 2.6570307932754567
+        },
+        {
+          "term": "pointed to",
+          "contribution": -2.365533071686075
+        },
+        {
+          "term": "wall street",
+          "contribution": -2.288860017880495
+        },
+        {
+          "term": "shares",
+          "contribution": -2.125088050736112
+        },
+        {
+          "term": "google",
+          "contribution": 2.107672883658106
+        },
+        {
+          "term": "wall",
+          "contribution": -2.053445892313083
+        },
+        {
+          "term": "street the",
+          "contribution": -1.9135479479430177
+        },
+        {
+          "term": "street",
+          "contribution": -1.8732510256322525
+        },
+        {
+          "term": "on google",
+          "contribution": 1.8476521677505442
+        },
+        {
+          "term": "process",
+          "contribution": 1.7796248659270333
+        }
+      ],
+      "note": "Positive contributions favor the prediction over the runner-up; top 10 only."
+    }
+  },
+  {
+    "model": "logistic_regression",
+    "source_row": 32,
+    "text": "Sister of man who died in Vancouver police custody slams chief (Canadian Press) Canadian Press - VANCOUVER (CP) - The sister of a man who died after a violent confrontation with police has demanded the city's chief constable resign for defending the officer involved.",
+    "truth": "World",
+    "prediction": "World",
+    "evidence": {
+      "predicted_class": "World",
+      "runner_up": "Sci/Tech",
+      "score_margin": 12.363022222109626,
+      "intercept_or_prior_margin": -0.16222574483942415,
+      "top_word_contributions_to_margin": [
+        {
+          "term": "canadian press",
+          "contribution": 4.514957207637237
+        },
+        {
+          "term": "press",
+          "contribution": 1.7817234726289284
+        },
+        {
+          "term": "canadian",
+          "contribution": 1.3904439625390572
+        },
+        {
+          "term": "press canadian",
+          "contribution": 1.2861845600467607
+        },
+        {
+          "term": "police",
+          "contribution": 0.8154810752495425
+        },
+        {
+          "term": "man",
+          "contribution": 0.6307114544683035
+        },
+        {
+          "term": "demanded",
+          "contribution": 0.5328567902569251
+        },
+        {
+          "term": "city",
+          "contribution": 0.4873402866109223
+        },
+        {
+          "term": "who died",
+          "contribution": 0.46016775415898703
+        },
+        {
+          "term": "custody",
+          "contribution": 0.4286971991488222
+        }
+      ],
+      "note": "Positive contributions favor the prediction over the runner-up; top 10 only."
+    }
+  },
+  {
+    "model": "logistic_regression",
+    "source_row": 26,
+    "text": "Giddy Phelps Touches Gold for First Time Michael Phelps won the gold medal in the 400 individual medley and set a world record in a time of 4 minutes 8.26 seconds.",
+    "truth": "Sports",
+    "prediction": "Sports",
+    "evidence": {
+      "predicted_class": "Sports",
+      "runner_up": "World",
+      "score_margin": 2.7047688560349674,
+      "intercept_or_prior_margin": -0.27586023568505463,
+      "top_word_contributions_to_margin": [
+        {
+          "term": "time",
+          "contribution": 0.9241149359701866
+        },
+        {
+          "term": "medal",
+          "contribution": 0.9124291701590563
+        },
+        {
+          "term": "phelps",
+          "contribution": -0.8979847164997501
+        },
+        {
+          "term": "first time",
+          "contribution": -0.6427643837454821
+        },
+        {
+          "term": "minutes",
+          "contribution": 0.5473879830684643
+        },
+        {
+          "term": "won",
+          "contribution": 0.4863807037483291
+        },
+        {
+          "term": "gold medal",
+          "contribution": 0.45154362372650336
+        },
+        {
+          "term": "medal in",
+          "contribution": 0.4449177007732301
+        },
+        {
+          "term": "world record",
+          "contribution": -0.4354367674686245
+        },
+        {
+          "term": "medley",
+          "contribution": 0.3338440275152196
+        }
+      ],
+      "note": "Positive contributions favor the prediction over the runner-up; top 10 only."
+    }
+  },
+  {
+    "model": "logistic_regression",
+    "source_row": 0,
+    "text": "Fears for T N pension after talks Unions representing workers at Turner   Newall say they are 'disappointed' after talks with stricken parent firm Federal Mogul.",
+    "truth": "Business",
+    "prediction": "Business",
+    "evidence": {
+      "predicted_class": "Business",
+      "runner_up": "World",
+      "score_margin": 2.828389608050455,
+      "intercept_or_prior_margin": 0.14904409652418807,
+      "top_word_contributions_to_margin": [
+        {
+          "term": "mogul",
+          "contribution": 0.9827885441954654
+        },
+        {
+          "term": "stricken",
+          "contribution": -0.826232005563218
+        },
+        {
+          "term": "firm",
+          "contribution": 0.7599526365264917
+        },
+        {
+          "term": "federal",
+          "contribution": 0.692030287882544
+        },
+        {
+          "term": "workers",
+          "contribution": 0.629620668461893
+        },
+        {
+          "term": "say",
+          "contribution": -0.5932605413429883
+        },
+        {
+          "term": "pension",
+          "contribution": 0.5897761822232737
+        },
+        {
+          "term": "say they",
+          "contribution": -0.5318046466037661
+        },
+        {
+          "term": "workers at",
+          "contribution": 0.5296326427509911
+        },
+        {
+          "term": "unions",
+          "contribution": 0.43572823547671236
+        }
+      ],
+      "note": "Positive contributions favor the prediction over the runner-up; top 10 only."
+    }
+  },
+  {
+    "model": "logistic_regression",
+    "source_row": 1,
+    "text": "The Race is On: Second Private Team Sets Launch Date for Human Spaceflight (SPACE.com) SPACE.com - TORONTO, Canada -- A second\\team of rocketeers competing for the  #36;10 million Ansari X Prize, a contest for\\privately funded suborbital space flight, has officially announced the first\\launch date for its manned rocket.",
+    "truth": "Sci/Tech",
+    "prediction": "Sci/Tech",
+    "evidence": {
+      "predicted_class": "Sci/Tech",
+      "runner_up": "World",
+      "score_margin": 18.953409725186308,
+      "intercept_or_prior_margin": 0.16222574483942415,
+      "top_word_contributions_to_margin": [
+        {
+          "term": "space",
+          "contribution": 4.747975327757418
+        },
+        {
+          "term": "com",
+          "contribution": 2.2724761505082856
+        },
+        {
+          "term": "launch",
+          "contribution": 2.1067549930381113
+        },
+        {
+          "term": "flight",
+          "contribution": 0.8793461462843067
+        },
+        {
+          "term": "human",
+          "contribution": 0.7210201601553688
+        },
+        {
+          "term": "team of",
+          "contribution": 0.6329327219800998
+        },
+        {
+          "term": "rocket",
+          "contribution": 0.602427855197601
+        },
+        {
+          "term": "private",
+          "contribution": 0.5495229806410661
+        },
+        {
+          "term": "toronto",
+          "contribution": -0.5193037379546391
+        },
+        {
+          "term": "10 million",
+          "contribution": 0.48319471174037965
+        }
+      ],
+      "note": "Positive contributions favor the prediction over the runner-up; top 10 only."
+    }
+  },
+  {
+    "model": "logistic_regression",
+    "source_row": 83,
+    "text": "Intel to delay product aimed for high-definition TVs SAN FRANCISCO -- In the latest of a series of product delays, Intel Corp. has postponed the launch of a video display chip it had previously planned to introduce by year end, putting off a showdown with Texas Instruments Inc. in the fast-growing market for high-definition television displays.",
+    "truth": "Business",
+    "prediction": "Sci/Tech",
+    "evidence": {
+      "predicted_class": "Sci/Tech",
+      "runner_up": "Business",
+      "score_margin": 7.966774450759693,
+      "intercept_or_prior_margin": 0.013181648315236077,
+      "top_word_contributions_to_margin": [
+        {
+          "term": "for high",
+          "contribution": -1.7275742275196149
+        },
+        {
+          "term": "high definition",
+          "contribution": 1.146130313201678
+        },
+        {
+          "term": "definition",
+          "contribution": 0.9546450562466975
+        },
+        {
+          "term": "intel",
+          "contribution": 0.9295683433377583
+        },
+        {
+          "term": "chip",
+          "contribution": 0.8291805882648756
+        },
+        {
+          "term": "launch",
+          "contribution": 0.6769270333062363
+        },
+        {
+          "term": "tvs",
+          "contribution": 0.6571856469528029
+        },
+        {
+          "term": "video",
+          "contribution": 0.6154644323711943
+        },
+        {
+          "term": "intel corp",
+          "contribution": 0.5811801163125793
+        },
+        {
+          "term": "corp",
+          "contribution": -0.544713907961315
+        }
+      ],
+      "note": "Positive contributions favor the prediction over the runner-up; top 10 only."
+    }
+  },
+  {
+    "model": "logistic_regression",
+    "source_row": 110,
+    "text": "Yahoo! Ups Ante for Small Businesses Web giant Yahoo! is gambling that price cuts on its domain name registration and Web hosting products will make it more competitive with discounters in the space -- which means that small businesses looking to move online get a sweeter deal through ...",
+    "truth": "Business",
+    "prediction": "Sci/Tech",
+    "evidence": {
+      "predicted_class": "Sci/Tech",
+      "runner_up": "Business",
+      "score_margin": 6.374099056641661,
+      "intercept_or_prior_margin": 0.013181648315236077,
+      "top_word_contributions_to_margin": [
+        {
+          "term": "yahoo",
+          "contribution": 2.3503005946027757
+        },
+        {
+          "term": "web",
+          "contribution": 2.1101383129412215
+        },
+        {
+          "term": "space",
+          "contribution": 1.6339653986977318
+        },
+        {
+          "term": "online",
+          "contribution": 0.9551316578276469
+        },
+        {
+          "term": "cuts",
+          "contribution": -0.688824246101424
+        },
+        {
+          "term": "domain",
+          "contribution": 0.62935164825647
+        },
+        {
+          "term": "small businesses",
+          "contribution": 0.6235844644372037
+        },
+        {
+          "term": "giant",
+          "contribution": -0.5655769962107469
+        },
+        {
+          "term": "looking",
+          "contribution": -0.5619915765982819
+        },
+        {
+          "term": "discounters",
+          "contribution": -0.5373534815351144
+        }
+      ],
+      "note": "Positive contributions favor the prediction over the runner-up; top 10 only."
+    }
+  },
+  {
+    "model": "logistic_regression",
+    "source_row": 20,
+    "text": "IBM to hire even more new workers By the end of the year, the computing giant plans to have its biggest headcount since 1991.",
+    "truth": "Sci/Tech",
+    "prediction": "Business",
+    "evidence": {
+      "predicted_class": "Business",
+      "runner_up": "Sci/Tech",
+      "score_margin": 1.4185175771379352,
+      "intercept_or_prior_margin": -0.013181648315236077,
+      "top_word_contributions_to_margin": [
+        {
+          "term": "workers",
+          "contribution": 0.7062165428825975
+        },
+        {
+          "term": "ibm",
+          "contribution": -0.7031411471563546
+        },
+        {
+          "term": "biggest",
+          "contribution": 0.6424570740467654
+        },
+        {
+          "term": "computing",
+          "contribution": -0.5946147181535334
+        },
+        {
+          "term": "giant",
+          "contribution": 0.5655769962107469
+        },
+        {
+          "term": "to hire",
+          "contribution": 0.5646041046875891
+        },
+        {
+          "term": "end of",
+          "contribution": 0.5109416541576131
+        },
+        {
+          "term": "more new",
+          "contribution": 0.37419858010308876
+        },
+        {
+          "term": "its biggest",
+          "contribution": 0.358644271239213
+        },
+        {
+          "term": "the end",
+          "contribution": -0.3446774053931276
+        }
+      ],
+      "note": "Positive contributions favor the prediction over the runner-up; top 10 only."
+    }
+  },
+  {
+    "model": "logistic_regression",
+    "source_row": 23,
+    "text": "Some People Not Eligible to Get in on Google IPO Google has billed its IPO as a way for everyday people to get in on the process, denying Wall Street the usual stranglehold it's had on IPOs. Public bidding, a minimum of just five shares, an open process with 28 underwriters - all this pointed to a new level of public participation. But this isn't the case.",
+    "truth": "Sci/Tech",
+    "prediction": "Business",
+    "evidence": {
+      "predicted_class": "Business",
+      "runner_up": "Sci/Tech",
+      "score_margin": 2.447845470174336,
+      "intercept_or_prior_margin": -0.013181648315236077,
+      "top_word_contributions_to_margin": [
+        {
+          "term": "google",
+          "contribution": -1.1292904939655255
+        },
+        {
+          "term": "bidding",
+          "contribution": 1.0628149606973332
+        },
+        {
+          "term": "people",
+          "contribution": -0.7146238179509619
+        },
+        {
+          "term": "in on",
+          "contribution": 0.7137885727294861
+        },
+        {
+          "term": "level of",
+          "contribution": 0.6797527047255668
+        },
+        {
+          "term": "process",
+          "contribution": -0.669869607922333
+        },
+        {
+          "term": "ipo",
+          "contribution": 0.5931556348783281
+        },
+        {
+          "term": "public",
+          "contribution": 0.5796551795963367
+        },
+        {
+          "term": "shares",
+          "contribution": 0.5780274162843861
+        },
+        {
+          "term": "street",
+          "contribution": 0.554925861411206
+        }
+      ],
+      "note": "Positive contributions favor the prediction over the runner-up; top 10 only."
+    }
+  }
+]

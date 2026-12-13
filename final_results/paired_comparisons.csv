@@ -1,0 +1,6 @@
+stage,first,second,first_only_correct,second_only_correct,both_correct,both_wrong,accuracy_difference_pp
+validation,naive_bayes_count,naive_bayes_tfidf,59,57,10825,1042,0.016690311274303316
+validation,logistic_regression_count,logistic_regression_tfidf,239,201,10782,761,0.3171159142118074
+validation,logistic_regression_count,naive_bayes_count,437,300,10584,662,1.143286322289916
+validation,logistic_regression_tfidf,naive_bayes_tfidf,282,181,10701,819,0.8428607193524118
+test,logistic_regression,naive_bayes,283,170,6720,427,1.4868421052631642

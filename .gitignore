@@ -1,0 +1,35 @@
+# Python and local settings
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mplconfig/
+.env
+.env.*
+.DS_Store
+.vscode/
+.idea/
+~$*
+
+# Downloaded inputs and local model binaries
+/data/train.csv
+/data/test.csv
+*.joblib
+**/models/
+
+# Local experiments and generated article-level exports
+/results/
+/rerun_results/
+/reproduction*/
+**/predictions.csv
+**/validation_predictions.csv
+**/overlap_rows.csv
+**/lr_business_tech_errors.csv
+
+# Course documents and archives stay outside the repository
+/Report/
+/Course_Files/
+*.docx
+*.pdf
+*.zip
